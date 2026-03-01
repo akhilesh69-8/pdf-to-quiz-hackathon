@@ -1,0 +1,7 @@
+Based on the following class notes, please generate a quiz consisting of exactly 20 Multiple Choice Questions (MCQs) that cover the core concepts.
+
+Output the result strictly as a valid JSON array of objects. Do not include any other markdown, headers, or text outside the JSON array.
+Each object in the array must have the following keys:
+- "question": The question text.
+- "options": A list of exactly 4 possible answer strings.
+- "answer": The exact string of the correct option from the "options" list.

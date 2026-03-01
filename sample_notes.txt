@@ -1,0 +1,5 @@
+Newton’s Laws of Motion:
+
+1. First Law: An object remains at rest or in uniform motion unless acted upon by an external force.
+2. Second Law: Force is equal to mass times acceleration (F = ma).
+3. Third Law: For every action, there is an equal and opposite reaction.
